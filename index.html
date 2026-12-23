@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Коды ТН ВЭД по товарам</title>
+<meta name="description" content="Коды ТН ВЭД, пошлина, маркировка и решения таможни по двадцати популярным товарам">
+<link rel="canonical" href="https://xn--80aaeh3aybso.xn--p1ai/">
+<link rel="icon" href="ikonka.svg" type="image/svg+xml">
+<style>
+:root { --fon: #f4f3ee; --list: #fff; --tekst: #1d2530; --tihiy: #5b6472; --liniya: #d8d5ca; --akcent: #0d6b52; --vnimanie: #8a4f00; --fon-vnimanie: #fdf3e1 }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--fon); color: var(--tekst); font: 16px/1.5 "Segoe UI", system-ui, sans-serif }
+main { max-width: 880px; margin: 0 auto; padding: 32px 16px 72px }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px }
+h2 { font-size: 20px; margin: 0 0 14px }
+p { margin: 0 0 12px }
+.tihiy { color: var(--tihiy); font-size: 14px }
+section { background: var(--list); border: 1px solid var(--liniya); border-radius: 10px; padding: 20px; margin-top: 20px }
+.vvod { display: grid; grid-template-columns: 220px 1fr; gap: 16px }
+.foto { display: flex; align-items: center; justify-content: center; min-height: 190px; border: 2px dashed var(--liniya); border-radius: 8px; text-align: center; cursor: pointer; padding: 10px; color: var(--tihiy); font-size: 14px }
+.foto:hover, .foto:focus-within { border-color: var(--akcent) }
+.foto img { max-width: 100%; max-height: 220px; border-radius: 4px }
+.foto input { position: absolute; opacity: 0; width: 1px; height: 1px }
+textarea, input[type=text], select { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #a9a697; border-radius: 6px; padding: 8px 10px }
+textarea { min-height: 120px; resize: vertical }
+:focus-visible { outline: 3px solid #7cc4ae; outline-offset: 1px }
+button { font: inherit; font-weight: 600; color: #fff; background: var(--akcent); border: 0; border-radius: 6px; padding: 10px 20px; cursor: pointer }
+button:hover { background: #0a5641 }
+button:disabled { background: #8b9691; cursor: default }
+button.tekstom { color: var(--akcent); background: none; padding: 4px 0; font-weight: 400; text-decoration: underline }
+.stroka { display: flex; gap: 14px; align-items: center; margin-top: 12px; flex-wrap: wrap }
+.vazhno { background: var(--fon-vnimanie); color: var(--vnimanie); border-radius: 6px; padding: 10px 12px; margin: 12px 0 0 }
+.kod { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 12px; border: 1px solid var(--liniya); border-radius: 8px; padding: 14px; margin-top: 10px; cursor: pointer }
+.kod:has(input:checked) { border-color: var(--akcent); box-shadow: inset 4px 0 0 var(--akcent) }
+.kod input { margin-top: 8px; accent-color: var(--akcent) }
+.kod > div { grid-column: 2 / -1 }
+.cifry { font: 600 22px/1.3 "Cascadia Mono", Consolas, monospace; letter-spacing: .02em }
+.uver { text-align: right; font-size: 14px; color: var(--tihiy) }
+.vopros { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: 16px; border-top: 1px solid var(--liniya); padding-top: 16px }
+.vopros label { grid-column: 1 / -1; font-weight: 600 }
+.polya { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px }
+.polya label { font-size: 14px; display: flex; flex-direction: column; justify-content: end; gap: 4px }
+details { margin-top: 16px }
+summary { cursor: pointer; color: var(--akcent); margin-bottom: 12px }
+table { width: 100%; border-collapse: collapse; margin-top: 18px; font-variant-numeric: tabular-nums }
+th, td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--liniya); font-weight: 400 }
+th:first-child { text-align: left }
+thead th { font-weight: 600; border-bottom: 2px solid var(--tekst) }
+.itog > * { font-weight: 700 }
+.minus { color: #a3271c }
+@media (max-width: 620px) { .vvod { grid-template-columns: 1fr } section { padding: 16px } .cifry { font-size: 18px } th, td { padding: 6px 4px; font-size: 15px } }
+a { color: var(--akcent) }
+nav { margin-bottom: 18px }
+nav a { margin-right: 18px }
+h1 { margin-bottom: 14px }
+ul { margin: 0; padding-left: 20px }
+li { margin-bottom: 9px }
+h3 { font-size: 16px; margin: 18px 0 8px }
+table { margin-top: 0 }
+th, td { text-align: left; vertical-align: top }
+.razdel th { font-weight: 600; padding-top: 20px; border-bottom: 2px solid var(--liniya) }
+.nomer { white-space: nowrap; font-variant-numeric: tabular-nums }
+td .nomer { font-weight: 600 }
+.vvodnaya { font-size: 18px }
+.itogo { font-size: 22px; font-weight: 600; line-height: 1.3; margin: 20px 0 8px }
+#otvet > :last-child { margin-bottom: 0 }
+section { overflow-x: auto }
+#schet table { margin-top: 18px }
+#schet td, #schet th + th { text-align: right }
+</style>
+</head>
+<body>
+<main>
+<h1>Коды ТН ВЭД по товарам</h1>
+<p class="vvodnaya">Код с вариантами, пошлина, маркировка и что по этому товару уже решила таможня.</p>
+<p><a href="znak/"><b>Нужен ли «Честный знак»</b></a> — проверка по любому коду ТН ВЭД.</p>
+<section><ul><li><a href="bryuki/"><b>Брюки</b></a> — Код брюк складывается из четырёх ответов: ткань или трикотаж, мужские или женские, из какого волокна, джинсы или нет.</li><li><a href="igrushki/"><b>Игрушки</b></a> — Почти все детские игрушки — позиция 9503.</li><li><a href="kabel/"><b>Кабели</b></a> — Кабели и провода — позиция 8544.</li><li><a href="kurtka/"><b>Куртки</b></a> — Куртка из ткани — позиция 6201 (мужская) или 6202 (женская), из трикотажа — 6101 и 6102, из экокожи — 6210, из натуральной кожи — 4203.</li><li><a href="lampa/"><b>Лампы</b></a> — Лампочки — позиция 8539.</li><li><a href="mebel/"><b>Мебель</b></a> — На чём сидят — позиция 9401, столы, шкафы, кровати и полки — 9403, матрасы, подушки и одеяла — 9404.</li><li><a href="nasos/"><b>Насосы</b></a> — Насос для воды и других жидкостей — позиция 8413, для воздуха — 8414.</li><li><a href="obuv/"><b>Обувь</b></a> — Код обуви решает материал верха: ткань — 6404, пластмасса и экокожа — 6402, натуральная кожа — 6403, резиновые сапоги — 6401.</li><li><a href="perchatki/"><b>Перчатки</b></a> — У перчаток нет одной позиции, всё решает материал.</li><li><a href="remen/"><b>Ремни</b></a> — «Ремень» — это несколько разных товаров.</li><li><a href="ruchka/"><b>Ручки</b></a> — Шариковая ручка со сменным стержнем — <a class="nomer" href="ruchka/#9608109200">9608 10 920 0</a>, одноразовая — <a class="nomer" href="ruchka/#9608109900">9608 10 990 0</a>.</li><li><a href="svetilnik/"><b>Светильники</b></a> — Светильники — позиция 9405.</li><li><a href="svecha/"><b>Свечи</b></a> — Восковые, парафиновые и ароматические свечи, в том числе залитые в стакан, — один код, <a class="nomer" href="svecha/#3406000000">3406 00 000 0</a>.</li><li><a href="sumka/"><b>Сумки</b></a> — Сумки, рюкзаки, чемоданы и кошельки — позиция 4202.</li><li><a href="telefon/"><b>Телефоны и аксессуары</b></a> — Смартфон — <a class="nomer" href="telefon/#8517130000">8517 13 000 0</a>, кнопочный телефон — <a class="nomer" href="telefon/#8517140000">8517 14 000 0</a>.</li><li><a href="volosy/"><b>Товары для волос</b></a> — Средства для волос — позиция 3305: шампунь — <a class="nomer" href="volosy/#3305100000">3305 10 000 0</a>, краска, маска и спрей — <a class="nomer" href="volosy/#3305900009">3305 90 000 9</a>.</li><li><a href="upakovka/"><b>Упаковка</b></a> — Код упаковки зависит от материала.</li><li><a href="filtr/"><b>Фильтры</b></a> — Фильтры и очистители — позиция 8421, код зависит от того, что они чистят: воду, масло, топливо или воздух.</li><li><a href="fonar/"><b>Фонари</b></a> — Переносной фонарь на батарейках или аккумуляторе — <a class="nomer" href="fonar/#8513100000">8513 10 000 0</a>.</li><li><a href="futbolka/"><b>Футболки</b></a> — Футболка — трикотаж, позиция 6109.</li></ul></section>
+<p class="tihiy" style="margin-top:24px">Источники — внизу каждой страницы. Сайт частный, с таможней не связан.</p>
+</main>
+</body>
+</html>

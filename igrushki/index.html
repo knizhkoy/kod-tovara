@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Код ТН ВЭД для игрушек: пошлина, маркировка, решения таможни</title>
+<meta name="description" content="Почти все детские игрушки — позиция 9503. Код внутри неё зависит от того, кого изображает игрушка, из чего она сделана, набор это или одна вещь, есть ли мотор. Настольные игры и приставки — 9504, ёлочные и карнавальные товары — 9505.">
+<link rel="canonical" href="https://xn--80aaeh3aybso.xn--p1ai/igrushki/">
+<link rel="icon" href="../ikonka.svg" type="image/svg+xml">
+<style>
+:root { --fon: #f4f3ee; --list: #fff; --tekst: #1d2530; --tihiy: #5b6472; --liniya: #d8d5ca; --akcent: #0d6b52; --vnimanie: #8a4f00; --fon-vnimanie: #fdf3e1 }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--fon); color: var(--tekst); font: 16px/1.5 "Segoe UI", system-ui, sans-serif }
+main { max-width: 880px; margin: 0 auto; padding: 32px 16px 72px }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px }
+h2 { font-size: 20px; margin: 0 0 14px }
+p { margin: 0 0 12px }
+.tihiy { color: var(--tihiy); font-size: 14px }
+section { background: var(--list); border: 1px solid var(--liniya); border-radius: 10px; padding: 20px; margin-top: 20px }
+.vvod { display: grid; grid-template-columns: 220px 1fr; gap: 16px }
+.foto { display: flex; align-items: center; justify-content: center; min-height: 190px; border: 2px dashed var(--liniya); border-radius: 8px; text-align: center; cursor: pointer; padding: 10px; color: var(--tihiy); font-size: 14px }
+.foto:hover, .foto:focus-within { border-color: var(--akcent) }
+.foto img { max-width: 100%; max-height: 220px; border-radius: 4px }
+.foto input { position: absolute; opacity: 0; width: 1px; height: 1px }
+textarea, input[type=text], select { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #a9a697; border-radius: 6px; padding: 8px 10px }
+textarea { min-height: 120px; resize: vertical }
+:focus-visible { outline: 3px solid #7cc4ae; outline-offset: 1px }
+button { font: inherit; font-weight: 600; color: #fff; background: var(--akcent); border: 0; border-radius: 6px; padding: 10px 20px; cursor: pointer }
+button:hover { background: #0a5641 }
+button:disabled { background: #8b9691; cursor: default }
+button.tekstom { color: var(--akcent); background: none; padding: 4px 0; font-weight: 400; text-decoration: underline }
+.stroka { display: flex; gap: 14px; align-items: center; margin-top: 12px; flex-wrap: wrap }
+.vazhno { background: var(--fon-vnimanie); color: var(--vnimanie); border-radius: 6px; padding: 10px 12px; margin: 12px 0 0 }
+.kod { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 12px; border: 1px solid var(--liniya); border-radius: 8px; padding: 14px; margin-top: 10px; cursor: pointer }
+.kod:has(input:checked) { border-color: var(--akcent); box-shadow: inset 4px 0 0 var(--akcent) }
+.kod input { margin-top: 8px; accent-color: var(--akcent) }
+.kod > div { grid-column: 2 / -1 }
+.cifry { font: 600 22px/1.3 "Cascadia Mono", Consolas, monospace; letter-spacing: .02em }
+.uver { text-align: right; font-size: 14px; color: var(--tihiy) }
+.vopros { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: 16px; border-top: 1px solid var(--liniya); padding-top: 16px }
+.vopros label { grid-column: 1 / -1; font-weight: 600 }
+.polya { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px }
+.polya label { font-size: 14px; display: flex; flex-direction: column; justify-content: end; gap: 4px }
+details { margin-top: 16px }
+summary { cursor: pointer; color: var(--akcent); margin-bottom: 12px }
+table { width: 100%; border-collapse: collapse; margin-top: 18px; font-variant-numeric: tabular-nums }
+th, td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--liniya); font-weight: 400 }
+th:first-child { text-align: left }
+thead th { font-weight: 600; border-bottom: 2px solid var(--tekst) }
+.itog > * { font-weight: 700 }
+.minus { color: #a3271c }
+@media (max-width: 620px) { .vvod { grid-template-columns: 1fr } section { padding: 16px } .cifry { font-size: 18px } th, td { padding: 6px 4px; font-size: 15px } }
+a { color: var(--akcent) }
+nav { margin-bottom: 18px }
+nav a { margin-right: 18px }
+h1 { margin-bottom: 14px }
+ul { margin: 0; padding-left: 20px }
+li { margin-bottom: 9px }
+h3 { font-size: 16px; margin: 18px 0 8px }
+table { margin-top: 0 }
+th, td { text-align: left; vertical-align: top }
+.razdel th { font-weight: 600; padding-top: 20px; border-bottom: 2px solid var(--liniya) }
+.nomer { white-space: nowrap; font-variant-numeric: tabular-nums }
+td .nomer { font-weight: 600 }
+.vvodnaya { font-size: 18px }
+.itogo { font-size: 22px; font-weight: 600; line-height: 1.3; margin: 20px 0 8px }
+#otvet > :last-child { margin-bottom: 0 }
+section { overflow-x: auto }
+#schet table { margin-top: 18px }
+#schet td, #schet th + th { text-align: right }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">Все товары</a></nav>
+<h1>Код ТН ВЭД для игрушек</h1>
+<p class="vvodnaya">Почти все детские игрушки — позиция 9503. Код внутри неё зависит от того, кого изображает игрушка, из чего она сделана, набор это или одна вещь, есть ли мотор. Настольные игры и приставки — 9504, ёлочные и карнавальные товары — 9505.</p>
+<p><b>Пошлина при ввозе в Россию:</b> от 5 до 10 % — смотрите таблицу.</p>
+<p class="vazhno">Таможенный сбор — 73 860 ₽ за партию при любой её стоимости, если в ней есть 9504 50 000 1, 9504 50 000 2.</p>
+<section>
+<h2>Коды и пошлина</h2>
+<table><thead><tr><th scope="col">Товар</th><th scope="col">Код</th><th scope="col">Пошлина</th></tr></thead><tbody>
+<tr class="razdel"><th colspan="3" scope="colgroup">Куклы, звери, фигурки</th></tr>
+<tr><th scope="row" rowspan="1">Кукла, которая изображает человека</th><td><a class="nomer" href="#9503002100">9503 00 210 0</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="1">Одежда, обувь и другие принадлежности для куклы</th><td><a class="nomer" href="#9503002900">9503 00 290 0</a></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Мягкая игрушка: мишка, заяц, подвеска на сумку длиннее 10 см</th><td><a class="nomer" href="#9503004100">9503 00 410 0</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="1">Фигурка животного или существа, динозавр, робот<br><span class="tihiy">не набивные</span></th><td><a class="nomer" href="#9503004900">9503 00 490 0</a></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Коляска для куклы</th><td><a class="nomer" href="#9503001001">9503 00 100 1</a></td><td>7,5 %</td></tr>
+<tr class="razdel"><th colspan="3" scope="colgroup">Наборы, конструкторы, головоломки</th></tr>
+<tr><th scope="row" rowspan="2">Конструктор</th><td><a class="nomer" href="#9503003500">9503 00 350 0</a><br><span class=tihiy>пластмассовый</span></td><td>10 %</td></tr>
+<tr><td><a class="nomer" href="#9503003900">9503 00 390 0</a><br><span class=tihiy>из других материалов</span></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Сборная модель в масштабе, электрическая железная дорога</th><td><a class="nomer" href="#9503003000">9503 00 300 0</a></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="2">Пазл, головоломка</th><td><a class="nomer" href="#9503006900">9503 00 690 0</a><br><span class=tihiy>картонные и прочие</span></td><td>10 %</td></tr>
+<tr><td><a class="nomer" href="#9503006100">9503 00 610 0</a><br><span class=tihiy>деревянные</span></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Набор для творчества, набор из разных игрушек</th><td><a class="nomer" href="#9503007000">9503 00 700 0</a></td><td>10 %</td></tr>
+<tr class="razdel"><th colspan="3" scope="colgroup">С мотором, со звуком, для катания</th></tr>
+<tr><th scope="row" rowspan="2">Игрушка с мотором, машинка на пульте</th><td><a class="nomer" href="#9503007500">9503 00 750 0</a><br><span class=tihiy>пластмассовая</span></td><td>10 %</td></tr>
+<tr><td><a class="nomer" href="#9503007900">9503 00 790 0</a><br><span class=tihiy>из других материалов</span></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Игрушечный музыкальный инструмент</th><td><a class="nomer" href="#9503005500">9503 00 550 0</a></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Самокат, каталка, трёхколёсный велосипед, детский электромобиль</th><td><a class="nomer" href="#9503001009">9503 00 100 9</a></td><td>10 %</td></tr>
+<tr class="razdel"><th colspan="3" scope="colgroup">Остальные игрушки</th></tr>
+<tr><th scope="row" rowspan="1">Игрушечное оружие</th><td><a class="nomer" href="#9503008100">9503 00 810 0</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="1">Литая металлическая мини-модель машины</th><td><a class="nomer" href="#9503008500">9503 00 850 0</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="1">Пластмассовая игрушка без мотора</th><td><a class="nomer" href="#9503009500">9503 00 950 0</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="1">Игрушка из дерева, ткани, резины</th><td><a class="nomer" href="#9503009909">9503 00 990 9</a></td><td>7,5 %</td></tr>
+<tr><th scope="row" rowspan="3">Воздушный шар</th><td><a class="nomer" href="#9503009909">9503 00 990 9</a><br><span class=tihiy>латексный</span></td><td>7,5 %</td></tr>
+<tr><td><a class="nomer" href="#9503009500">9503 00 950 0</a><br><span class=tihiy>из плёнки</span></td><td>7,5 %</td></tr>
+<tr><td><a class="nomer" href="#9503004900">9503 00 490 0</a><br><span class=tihiy>из плёнки в виде животного</span></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="1">Игровая палатка</th><td><a class="nomer" href="#9503009901">9503 00 990 1</a></td><td>7,5 %</td></tr>
+<tr class="razdel"><th colspan="3" scope="colgroup">Игры и праздник</th></tr>
+<tr><th scope="row" rowspan="1">Настольная игра с полем и фишками</th><td><a class="nomer" href="#9504908009">9504 90 800 9</a></td><td>5 %</td></tr>
+<tr><th scope="row" rowspan="1">Игральные карты и игра, где главное — карты</th><td><a class="nomer" href="#9504400000">9504 40 000 0</a></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="2">Игровая приставка</th><td><a class="nomer" href="#9504500001">9504 50 000 1</a><br><span class=tihiy>к телевизору</span></td><td>10 %</td></tr>
+<tr><td><a class="nomer" href="#9504500002">9504 50 000 2</a><br><span class=tihiy>со своим экраном, а также геймпад и руль</span></td><td>10 %</td></tr>
+<tr><th scope="row" rowspan="2">Ёлочные игрушки</th><td><a class="nomer" href="#9505101000">9505 10 100 0</a><br><span class=tihiy>стеклянные</span></td><td>8 %</td></tr>
+<tr><td><a class="nomer" href="#9505109000">9505 10 900 0</a><br><span class=tihiy>из других материалов</span></td><td>8 %</td></tr>
+<tr><th scope="row" rowspan="1">Карнавальный набор, слайм</th><td><a class="nomer" href="#9505900000">9505 90 000 0</a></td><td>8 %</td></tr>
+</tbody></table>
+<p class="tihiy" style="margin:14px 0 0">Нажмите на код — откроется расчёт пошлины, НДС и прибыли с одной штуки.</p>
+</section>
+<section id="raschet" hidden>
+<h2>Расчёт для кода</h2>
+<form id="dengi">
+<div class="polya">
+<label>Цена в Китае, ¥ за штуку<input type="text" inputmode="decimal" name="yuan"></label>
+<label>Вес штуки с упаковкой, кг<input type="text" inputmode="decimal" name="ves"></label>
+<label>Сколько штук в партии<input type="text" inputmode="numeric" name="sht"></label>
+<label>Цена продажи, ₽<input type="text" inputmode="decimal" name="tsena"></label>
+<label>Комиссия площадки, %<input type="text" inputmode="decimal" name="komissiya"></label>
+</div>
+<details>
+<summary>Курс, перевозка, декларация, маркировка и НДС</summary>
+<div class="polya">
+<label>Юань, ₽<input type="text" inputmode="decimal" name="kurs" value="12,31"></label>
+<label>Перевозка, ₽ за кг<input type="text" inputmode="decimal" name="perevozka" value="190"></label>
+<label>Декларация и брокер, ₽ за партию<input type="text" inputmode="decimal" name="deklaratsiya" value="25000"></label>
+<label>НДС на ввозе<select name="nds"><option value="22">22 %</option><option value="10">10 %: детское с сертификатом, часть продуктов и лекарств</option></select></label>
+<label>«Честный знак»<select name="znak"><option value="0">не нужен</option><option value="0.61">нужен: 61 копейка за код</option></select></label>
+<label>Наклейка с кодом, ₽ за штуку<input type="text" inputmode="decimal" name="nakleyka" value="0"></label>
+</div>
+<p class="tihiy" style="margin-top:10px">Это примеры, впишите свои числа. Юань — по курсу Банка России на 23.12.2026, обмен и перевод обычно дороже. Перевозка — сборный груз из Гуанчжоу в Москву, около 200&nbsp;кг; мелкая партия выйдет дороже. За декларацию берут от 25&nbsp;000 до 70&nbsp;000&nbsp;₽.</p>
+</details>
+</form>
+<div id="schet" aria-live="polite"></div>
+</section>
+<section>
+<h2>Как выбрать код</h2>
+<ul><li><b>Кого изображает.</b> Человек — это кукла, <a class="nomer" href="#9503002100">9503 00 210 0</a>. Зверь, робот, монстр — <a class="nomer" href="#9503004100">9503 00 410 0</a>, если игрушка набивная, и <a class="nomer" href="#9503004900">9503 00 490 0</a>, если нет.</li><li><b>Набор или одна вещь.</b> Разные игрушки или материалы для творчества в одной упаковке — <a class="nomer" href="#9503007000">9503 00 700 0</a>.</li><li><b>Мотор.</b> Для игрушек с мотором есть <a class="nomer" href="#9503007500">9503 00 750 0</a> и <a class="nomer" href="#9503007900">9503 00 790 0</a>, но это «прочие»: робота с моторами Беларусь оставила в <a class="nomer" href="#9503004900">9503 00 490 0</a>.</li><li><b>Материал</b> решает только у остальных: пластмасса — <a class="nomer" href="#9503009500">9503 00 950 0</a>, всё другое — <a class="nomer" href="#9503009909">9503 00 990 9</a>.</li><li><b>По справочнику это не игрушки:</b> игрушки для собак и кошек, двухколёсный велосипед (8712), гироскутер (8711 60), санки (8716).</li></ul>
+</section>
+<section>
+<h2>Что говорит таможня</h2>
+<h3>Решения комиссии ЕАЭС — действуют во всех странах союза</h3><ul><li><a href="https://adilet.zan.kz/rus/docs/H23EK000149">Решение № 149 от 17.10.2023</a>. Наборы для творчества: алмазная мозаика, песочные картины, аппликации — <a class="nomer" href="#9503007000">9503 00 700 0</a>.</li><li><a href="https://adilet.zan.kz/rus/docs/H24EK000032">Решение № 32 от 01.04.2024</a>. Воздушные шары из любых материалов — 9503.</li><li><a href="https://adilet.zan.kz/rus/docs/H18EK000172">Решение № 172 от 30.10.2018</a>. Квадрокоптер с GPS или автоматическим полётом — 8806. Простой, без камеры и автополёта, для развлечения — 9503.</li><li><a href="https://adilet.zan.kz/rus/docs/H15EK000152">Решение № 152 от 17.11.2015</a>. Детские санки — 8716.</li></ul><h3>Разъяснения ФТС — обязательны при ввозе в Россию</h3><ul><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 312</a>. Робот-игрушка — 9503.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 257</a>. Пластмассовое игрушечное оружие с мягкими пулями — <a class="nomer" href="#9503008100">9503 00 810 0</a>.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 329</a>. Детский электросамокат до 3 км/ч — 9503.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 227</a>. Карнавальный набор из маски, ушек, хвоста и галстука — 9505.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 236</a>. Доска для рисования магнитной крошкой — <a class="nomer" href="#9503007000">9503 00 700 0</a>.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 111</a>. Мягкая новогодняя игрушка на цепочке: до 10 см это брелок, 7117, длиннее — 9503.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 311</a>. Настольная игра, где карты — единственный или главный элемент, — <a class="nomer" href="#9504400000">9504 40 000 0</a>.</li><li><a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">ФТС, п. 350</a>. PS Portal — <a class="nomer" href="#9504500001">9504 50 000 1</a>, Nintendo Switch — <a class="nomer" href="#9504500002">9504 50 000 2</a>.</li></ul><h3>Предварительные решения по похожим товарам</h3><ul><li><b>Беларусь</b>, <a class="nomer" href="#9503001009">9503 00 100 9</a>. <span class="tihiy">Игрушечный электромобиль, предназначенный для детей от 3 лет, состоящий из следующих узлов: кузов, рама, ходовая часть с подвеской, электродвигатели, рулевое управление. Товар оснащен ремнем безопасности, различными световыми (огни фар, подсветка приборной панели) и звуковыми…</span></li><li><b>Беларусь</b>, <a class="nomer" href="#9503004900">9503 00 490 0</a>. <span class="tihiy">Товар представляет собой робототехнический программно-аппаратный комплекс предназначенный для обучения овладения навыками манипулирования, профессиональной разработки и дополнения пользовательскими функциями, интерфейсами и сценариями при помощи программирования (образовательные…</span></li><li><b>Россия</b>, <a class="nomer" href="#9503007000">9503 00 700 0</a>. <span class="tihiy">Набор для детей старше 5 лет, предназначенный для обучения в игровой форме бисероплетению и вышиванию, состоит из пластикового органайзера, разделенного на отсеки (общее количество отсеков 26), которые заполнены: некалиброванным однотонным бисером из полимерного материала (22…</span></li><li><b>Беларусь</b>, <a class="nomer" href="#9505900000">9505 90 000 0</a>. <span class="tihiy">Товар, по сведениям заявителя, позиционируется как игрушка, представлена приятной на ощупь массой, изменяющей форму, напоминающей тягучую и желеобразную субстанцию; масса обладает свойствами неньютоновской жидкости. Состав: дистиллированная вода, водная эмульсия…</span></li></ul><p class="tihiy" style="margin-top:12px">Предварительное решение выдают на один конкретный товар, и действует оно в своей стране. Здесь это подсказка, как рассуждает таможня.</p>
+</section>
+<section>
+<h2>«Честный знак» и ОКПД2</h2>
+<table><thead><tr><th scope="col">Код</th><th scope="col">Что маркируют и с какого дня</th></tr></thead><tbody><tr><td>9503 00, 9504 40, 9504 90 800 9</td><td>Игрушки и игры, кроме воздушных шаров, трёхколёсных велосипедов и карт для азартных игр: с 01.12.2025. Ввезённое раньше можно продавать в розницу без кода по 28.02.2027.<br><span class=tihiy>ОКПД2 32.40</span></td></tr><tr><td>9503 00 100 9</td><td>Только трёхколёсные велосипеды: с 01.09.2024.<br><span class=tihiy>ОКПД2 32.40.31.121</span></td></tr></tbody></table><p style="margin:14px 0 0">Остальных кодов с этой страницы в перечнях маркировки нет: 9504 50, 9505.</p>
+<p style="margin:14px 0 0"><a href="../znak/">Нужен ли «Честный знак» сегодня</a> — проверка по любому коду.</p>
+</section>
+<p class="tihiy" style="margin-top:24px">Проверено 22.12.2026, пошлины и евро — на 23.12.2026. Коды и пошлины — <a href="https://eec.eaeunion.org/comission/department/catr/ett/">тариф ЕАЭС</a> с правками на 01.11.2026, курс евро — Банка России, 88,61 ₽. Разъяснения ФТС — <a href="https://legalacts.ru/doc/prikaz-fts-rossii-ot-17112021-n-995-ob-utverzhdenii/">приказ № 995</a> в редакции 17.07.2026. Маркировка — распоряжение № 792-р, постановления 2026 года и календарь «Честного знака» на 22.12.2026, списком — <a href="../znak/">на странице проверки</a>. ОКПД2 — из тех же документов. Предварительные решения — база ЕЭК на 22.12.2026. Код в декларации подтверждает декларант. Сайт частный, с таможней не связан.</p>
+<script>const KODY = {"9503001001": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503001009": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503002100": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503002900": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503003000": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503003500": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503003900": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503004100": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503004900": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503005500": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503006100": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503006900": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503007000": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503007500": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503007900": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503008100": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503008500": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503009500": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503009901": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9503009909": {"stavka": "7,5 %", "protsent": 7.5, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9504400000": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9504500001": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 73860, "teh": 0, "znak": ""}, "9504500002": {"stavka": "10 %", "protsent": 10.0, "evro": 0.0, "kg": false, "max": false, "sbor": 73860, "teh": 0, "znak": ""}, "9504908009": {"stavka": "5 %", "protsent": 5.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": "2025-12-01"}, "9505101000": {"stavka": "8 %", "protsent": 8.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": ""}, "9505109000": {"stavka": "8 %", "protsent": 8.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": ""}, "9505900000": {"stavka": "8 %", "protsent": 8.0, "evro": 0.0, "kg": false, "max": false, "sbor": 0, "teh": 0, "znak": ""}}, KURS = {"CNY": 12.3063, "EUR": 88.6137}</script>
+<script src="../raschet.js"></script>
+</main>
+</body>
+</html>
