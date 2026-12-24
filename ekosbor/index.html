@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экосбор 2026–2027: проверка по коду ТН ВЭД и ОКПД2, расчёт, сроки</title>
+<meta name="description" content="Впишите код ТН ВЭД или ОКПД2 и узнайте, платить ли экосбор и сколько стоит килограмм товара и упаковки. Кто сдаёт отчёт, до какого числа и какие штрафы">
+<link rel="canonical" href="https://xn--80aaeh3aybso.xn--p1ai/ekosbor/">
+<link rel="icon" href="../ikonka.svg" type="image/svg+xml">
+<style>
+:root { --fon: #f4f3ee; --list: #fff; --tekst: #1d2530; --tihiy: #5b6472; --liniya: #d8d5ca; --akcent: #0d6b52; --vnimanie: #8a4f00; --fon-vnimanie: #fdf3e1 }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; background: var(--fon); color: var(--tekst); font: 16px/1.5 "Segoe UI", system-ui, sans-serif }
+main { max-width: 880px; margin: 0 auto; padding: 32px 16px 72px }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px }
+h2 { font-size: 20px; margin: 0 0 14px }
+p { margin: 0 0 12px }
+.tihiy { color: var(--tihiy); font-size: 14px }
+section { background: var(--list); border: 1px solid var(--liniya); border-radius: 10px; padding: 20px; margin-top: 20px }
+.vvod { display: grid; grid-template-columns: 220px 1fr; gap: 16px }
+.foto { display: flex; align-items: center; justify-content: center; min-height: 190px; border: 2px dashed var(--liniya); border-radius: 8px; text-align: center; cursor: pointer; padding: 10px; color: var(--tihiy); font-size: 14px }
+.foto:hover, .foto:focus-within { border-color: var(--akcent) }
+.foto img { max-width: 100%; max-height: 220px; border-radius: 4px }
+.foto input { position: absolute; opacity: 0; width: 1px; height: 1px }
+textarea, input[type=text], select { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #a9a697; border-radius: 6px; padding: 8px 10px }
+textarea { min-height: 120px; resize: vertical }
+:focus-visible { outline: 3px solid #7cc4ae; outline-offset: 1px }
+button { font: inherit; font-weight: 600; color: #fff; background: var(--akcent); border: 0; border-radius: 6px; padding: 10px 20px; cursor: pointer }
+button:hover { background: #0a5641 }
+button:disabled { background: #8b9691; cursor: default }
+button.tekstom { color: var(--akcent); background: none; padding: 4px 0; font-weight: 400; text-decoration: underline }
+.stroka { display: flex; gap: 14px; align-items: center; margin-top: 12px; flex-wrap: wrap }
+.vazhno { background: var(--fon-vnimanie); color: var(--vnimanie); border-radius: 6px; padding: 10px 12px; margin: 12px 0 0 }
+.kod { display: grid; grid-template-columns: 22px 1fr auto; gap: 4px 12px; border: 1px solid var(--liniya); border-radius: 8px; padding: 14px; margin-top: 10px; cursor: pointer }
+.kod:has(input:checked) { border-color: var(--akcent); box-shadow: inset 4px 0 0 var(--akcent) }
+.kod input { margin-top: 8px; accent-color: var(--akcent) }
+.kod > div { grid-column: 2 / -1 }
+.cifry { font: 600 22px/1.3 "Cascadia Mono", Consolas, monospace; letter-spacing: .02em }
+.uver { text-align: right; font-size: 14px; color: var(--tihiy) }
+.osnova { border-left: 4px solid var(--akcent); padding: 2px 0 2px 12px }
+.vopros { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: 16px; border-top: 1px solid var(--liniya); padding-top: 16px }
+.vopros label { grid-column: 1 / -1; font-weight: 600 }
+.polya { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px }
+.polya label { font-size: 14px; display: flex; flex-direction: column; justify-content: end; gap: 4px }
+details { margin-top: 16px }
+summary { cursor: pointer; color: var(--akcent); margin-bottom: 12px }
+table { width: 100%; border-collapse: collapse; margin-top: 18px; font-variant-numeric: tabular-nums }
+th, td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--liniya); font-weight: 400 }
+th:first-child { text-align: left }
+thead th { font-weight: 600; border-bottom: 2px solid var(--tekst) }
+.itog > * { font-weight: 700 }
+.minus { color: #a3271c }
+@media (max-width: 620px) { .vvod { grid-template-columns: 1fr } section { padding: 16px } .cifry { font-size: 18px } th, td { padding: 6px 4px; font-size: 15px } }
+a { color: var(--akcent) }
+nav { margin-bottom: 18px }
+nav a { margin-right: 18px }
+h1 { margin-bottom: 14px }
+ul { margin: 0; padding-left: 20px }
+li { margin-bottom: 9px }
+h3 { font-size: 16px; margin: 18px 0 8px }
+table { margin-top: 0 }
+th, td { text-align: left; vertical-align: top }
+.razdel th { font-weight: 600; padding-top: 20px; border-bottom: 2px solid var(--liniya) }
+.nomer { white-space: nowrap; font-variant-numeric: tabular-nums }
+td .nomer { font-weight: 600 }
+td .tihiy { font-size: 13px }
+.vvodnaya { font-size: 18px }
+.itogo { font-size: 22px; font-weight: 600; line-height: 1.3; margin: 20px 0 8px }
+#otvet > :last-child { margin-bottom: 0 }
+section { overflow-x: auto }
+#schet table { margin-top: 18px }
+#schet td, #schet th + th, .chisla td, .chisla th + th { text-align: right }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">Коды по товарам</a></nav>
+<h1>Экосбор: платить ли и сколько</h1>
+<p class="vvodnaya">Впишите код ТН ВЭД или ОКПД2. Ответ — есть ли товар в перечне и сколько стоит килограмм. Ниже — сумма за ваш вес вместе с упаковкой.</p>
+<section>
+<form id="proverka" class="stroka" style="margin-top:0">
+<label for="kod" style="flex-basis:100%">Код ТН ВЭД или ОКПД2</label>
+<input type="text" inputmode="decimal" id="kod" name="kod" autocomplete="off" placeholder="8516 31 000 9 или 27.51.23.110" style="flex:1 1 200px; width:auto">
+<button>Проверить</button>
+</form>
+<div id="otvet" aria-live="polite"></div>
+</section>
+<section>
+<h2>Сколько выйдет</h2>
+<form id="ekoschet">
+<div class="polya">
+<label>За какой год<select name="god"><option>2025</option><option>2026</option><option>2027</option></select></label>
+<label>Группа товара<select name="gruppa"><option value="">Не выбрана или нет в перечне</option><option value="1">1. Одежда и изделия текстильные</option><option value="2">2. Изделия из бумаги и издательская продукция печатная</option><option value="3">3. Изделия из картона</option><option value="4">4. Нефтепродукты</option><option value="5">5. Шины, покрышки, камеры резиновые и изделия из резины прочие</option><option value="шины">5. Новые шины без сертификата по ГОСТ Р 51893-2024</option><option value="6">6. Трубы, трубки, шланги, ленты конвейерные, бельтинг из вулканизированной резины</option><option value="7">7. Изделия пластмассовые прочие</option><option value="8">8. Зеркала стеклянные</option><option value="9">9. Стекло и изделия из стекла</option><option value="10">10. Оборудование и инструменты ручные с механизированным приводом</option><option value="11">11. Элементы первичные и батареи первичных элементов</option><option value="12">12. Аккумуляторы свинцовые</option><option value="13">13. Батареи аккумуляторные</option><option value="14">14. Оборудование электрическое осветительное</option><option value="15">15. Фильтры для двигателей внутреннего сгорания</option><option value="16">16. Изделия пластмассовые строительные</option></select></label>
+<label>Вес товара без упаковки, кг<input type="text" inputmode="decimal" name="ves"></label>
+</div>
+<h3>Упаковка, кг</h3>
+<div class="polya">
+<label>Картон (знаки 20, 21)<input type="text" inputmode="decimal" name="46"></label>
+<label>Бумага (22–39)<input type="text" inputmode="decimal" name="45"></label>
+<label>Полиэтилен: плёнка, пакеты, канистры (2, 4)<input type="text" inputmode="decimal" name="37"></label>
+<label>Дерево: поддоны, ящики (50–59)<input type="text" inputmode="decimal" name="48"></label>
+</div>
+<details>
+<summary>Другие материалы</summary>
+<div class="polya">
+<label>Полипропилен, полистирол, ПВХ (3, 5, 6)<input type="text" inputmode="decimal" name="38"></label>
+<label>ПЭТ прозрачный и голубой (1)<input type="text" inputmode="decimal" name="33"></label>
+<label>ПЭТ других цветов (1)<input type="text" inputmode="decimal" name="34"></label>
+<label>Другая и смешанная пластмасса (7–19, 90–94)<input type="text" inputmode="decimal" name="40"></label>
+<label>Бумага и картон с плёнкой, фольгой, жестью (80–89)<input type="text" inputmode="decimal" name="52"></label>
+<label>Металл (40–49)<input type="text" inputmode="decimal" name="47"></label>
+<label>Ткань (60–69)<input type="text" inputmode="decimal" name="49"></label>
+<label>Стекло (70–72)<input type="text" inputmode="decimal" name="50"></label>
+<label>Другое стекло, стекло с пластмассой или металлом (73–79, 95–99)<input type="text" inputmode="decimal" name="51"></label>
+</div>
+</details>
+<p class="tihiy" style="margin-top:10px">В скобках — номер в треугольнике на самой упаковке.</p>
+</form>
+<div id="schet" aria-live="polite"></div>
+</section>
+<section>
+<h2>Кто платит</h2>
+<ul>
+<li><b>Компании и ИП, которые ввезли товар в Россию</b>, в том числе из Беларуси, Казахстана и других стран ЕАЭС, или сделали его здесь. Купили в России и перепродаёте — не платите.</li>
+<li><b>За упаковку ввезённого товара</b> — коробку, плёнку, поддон — платит тот, кто ввёз. Даже если самого товара в перечне нет.</li>
+<li><b>За упаковку российского товара</b> платит тот, кто её сделал или ввёз. Фасуете в купленную в России — за неё не платите.</li>
+<li><b>Не платят</b> за то, что вывезли из России, и за сырьё и детали, из которых сделали другой товар из перечня.</li>
+<li><b>Вместо денег</b> можно утилизировать столько же таких отходов через компанию из реестра и сдать акты.</li>
+</ul>
+</section>
+<section>
+<h2>Когда и как</h2>
+<ul>
+<li><b>Отчёт и деньги — до 15 апреля за прошлый год.</b> За 2026 год — до 15 апреля 2027 года. Отчёт сдают в <a href="https://lk-uoit.mnr.gov.ru/auth">системе учёта отходов</a>, нужна электронная подпись: усиленная квалифицированная или неквалифицированная через Госуслуги.</li>
+<li><b>Вес</b> пишут по каждому названию, целыми килограммами, товар и упаковку отдельно. Берут его из таможенных и товарных документов или спрашивают у поставщика.</li>
+<li><b>Пришло требование Росприроднадзора</b> — на оплату 30 дней.</li>
+<li><b>С 2028 года</b> за всё, что ввозят не из ЕАЭС, платить будут до выпуска с таможни.</li>
+</ul>
+<h3>Уже сейчас платят до выпуска</h3>
+<p>С 1 сентября 2026 до 1 сентября 2027 года идёт эксперимент. Если товар ввозят не из ЕАЭС, до выпуска с таможни платят экосбор за него и его упаковку и сдают отчёт о весе. Касается он только этих товаров:</p>
+<ul><li>шины, кроме авиационных и сельскохозяйственных — 4011 10, 4011 20, 4011 40, 4011 50, 4011 80, 4011 90</li><li>стиральные машины, кроме машин для прачечных — 8450</li><li>свинцовые аккумуляторы — 8507 10, 8507 20</li><li>мужские трикотажные брюки и бриджи из прочих материалов — 6103 49 000 1</li><li>полипропиленовая плёнка — 3920 20 210 9</li><li>алюминиевые банки до 1 литра — 7612 90 800 1</li><li>бумага и картон с пластмассовым покрытием плотнее 150 г/м² — 4811 51 000 9</li></ul>
+</section>
+<section>
+<h2>Штрафы</h2>
+<table><thead><tr><th scope="col">За что</th><th scope="col">ИП</th><th scope="col">Компания</th></tr></thead><tbody>
+<tr><th scope="row">Не сдали отчёт или опоздали</th><td>50–70&nbsp;тыс.&nbsp;₽</td><td>70–150&nbsp;тыс.&nbsp;₽</td></tr>
+<tr><th scope="row">Отчёт неполный или неверный</th><td>двойной сбор, не меньше 100&nbsp;тыс.&nbsp;₽</td><td>двойной сбор, не меньше 250&nbsp;тыс.&nbsp;₽</td></tr>
+<tr><th scope="row">Не заплатили сбор в срок</th><td>тройной сбор, не меньше 250&nbsp;тыс.&nbsp;₽</td><td>тройной сбор, не меньше 500&nbsp;тыс.&nbsp;₽</td></tr>
+</tbody></table>
+<p style="margin:14px 0 0">Сам сбор после штрафа всё равно платят.</p>
+</section>
+<section>
+<h2>Сколько стоит килограмм товара</h2>
+<table class="chisla"><thead><tr><th scope="col">Группа, ₽ за кг</th><th scope="col">2026 год</th><th scope="col">2027 год</th></tr></thead><tbody>
+<tr><th scope="row">1. Одежда и изделия текстильные</th><td>6,08</td><td>8,42</td></tr>
+<tr><th scope="row">2. Изделия из бумаги и издательская продукция печатная</th><td>1,18</td><td>1,54</td></tr>
+<tr><th scope="row">3. Изделия из картона</th><td>1,18</td><td>1,54</td></tr>
+<tr><th scope="row">4. Нефтепродукты</th><td>1,70</td><td>1,99</td></tr>
+<tr><th scope="row">5. Шины, покрышки, камеры резиновые и изделия из резины прочие</th><td>5,57</td><td>6,95</td></tr>
+<tr><th scope="row">5. Новые шины без сертификата по ГОСТ Р 51893-2024</th><td>100,22</td><td>125,06</td></tr>
+<tr><th scope="row">6. Трубы, трубки, шланги, ленты конвейерные, бельтинг из вулканизированной резины</th><td>3,34</td><td>4,63</td></tr>
+<tr><th scope="row">7. Изделия пластмассовые прочие</th><td>1,81</td><td>2,42</td></tr>
+<tr><th scope="row">8. Зеркала стеклянные</th><td>1,07</td><td>1,48</td></tr>
+<tr><th scope="row">9. Стекло и изделия из стекла</th><td>0,71</td><td>1,11</td></tr>
+<tr><th scope="row">10. Оборудование и инструменты ручные с механизированным приводом</th><td>11,51</td><td>15,39</td></tr>
+<tr><th scope="row">11. Элементы первичные и батареи первичных элементов</th><td>16,63</td><td>21,62</td></tr>
+<tr><th scope="row">12. Аккумуляторы свинцовые</th><td>1,01</td><td>1,31</td></tr>
+<tr><th scope="row">13. Батареи аккумуляторные</th><td>16,63</td><td>21,62</td></tr>
+<tr><th scope="row">14. Оборудование электрическое осветительное</th><td>4,33</td><td>5,79</td></tr>
+<tr><th scope="row">15. Фильтры для двигателей внутреннего сгорания</th><td>1,32</td><td>1,77</td></tr>
+<tr><th scope="row">16. Изделия пластмассовые строительные</th><td>1,17</td><td>1,82</td></tr>
+</tbody></table>
+<p class="tihiy" style="margin:14px 0 0">Это уже цена полного килограмма: норматив × базовая ставка × коэффициент. Группа 5 без новых шин посчитана с коэффициентом 1. В таблице ставок у всей группы стоит 18, а методика даёт его только новым шинам без сертификата.</p>
+</section>
+<section>
+<h2>Сколько стоит килограмм упаковки</h2>
+<table class="chisla"><thead><tr><th scope="col">Материал, ₽ за кг</th><th scope="col">2026 год</th><th scope="col">2027 год</th></tr></thead><tbody>
+<tr><th scope="row">Картон (знаки 20, 21)<br><span class="tihiy">вокруг товара — группа 46, сама упаковка на продажу — 19</span></th><td>2,21</td><td>3,07</td></tr>
+<tr><th scope="row">Бумага (22–39)<br><span class="tihiy">вокруг товара — группа 45, сама упаковка на продажу — 18</span></th><td>3,32</td><td>6,14</td></tr>
+<tr><th scope="row">Полиэтилен: плёнка, пакеты, канистры (2, 4)<br><span class="tihiy">вокруг товара — группы 35, 37, сама упаковка на продажу — 22, 24</span></th><td>7,16</td><td>14,90</td></tr>
+<tr><th scope="row">Дерево: поддоны, ящики (50–59)<br><span class="tihiy">вокруг товара — группа 48, сама упаковка на продажу — 17</span></th><td>2,86</td><td>3,96</td></tr>
+<tr><th scope="row">Полипропилен, полистирол, ПВХ (3, 5, 6)<br><span class="tihiy">вокруг товара — группы 36, 38, 39, сама упаковка на продажу — 23, 25, 26</span></th><td>8,95</td><td>19,86</td></tr>
+<tr><th scope="row">ПЭТ прозрачный и голубой (1)<br><span class="tihiy">вокруг товара — группа 33, сама упаковка на продажу — 20</span></th><td>5,37</td><td>9,93</td></tr>
+<tr><th scope="row">ПЭТ других цветов (1)<br><span class="tihiy">вокруг товара — группа 34, сама упаковка на продажу — 21</span></th><td>7,16</td><td>14,90</td></tr>
+<tr><th scope="row">Другая и смешанная пластмасса (7–19, 90–94)<br><span class="tihiy">вокруг товара — группы 40, 41, 42, 43, 44, сама упаковка на продажу — 27</span></th><td>10,74</td><td>24,83</td></tr>
+<tr><th scope="row">Бумага и картон с плёнкой, фольгой, жестью (80–89)<br><span class="tihiy">вокруг товара — группа 52, сама упаковка на продажу — 32</span></th><td>4,43</td><td>9,22</td></tr>
+<tr><th scope="row">Металл (40–49)<br><span class="tihiy">вокруг товара — группа 47, сама упаковка на продажу — 31</span></th><td>2,26</td><td>3,13</td></tr>
+<tr><th scope="row">Ткань (60–69)<br><span class="tihiy">вокруг товара — группа 49, сама упаковка на продажу — 28</span></th><td>22,78</td><td>42,12</td></tr>
+<tr><th scope="row">Стекло (70–72)<br><span class="tihiy">вокруг товара — группа 50, сама упаковка на продажу — 29</span></th><td>2,39</td><td>3,31</td></tr>
+<tr><th scope="row">Другое стекло, стекло с пластмассой или металлом (73–79, 95–99)<br><span class="tihiy">вокруг товара — группа 51, сама упаковка на продажу — 30</span></th><td>5,97</td><td>13,25</td></tr>
+</tbody></table>
+<p class="tihiy" style="margin:14px 0 0">В цене уже учтено, что за 2026 год платят за 75&nbsp;% веса упаковки, а за 2027-й — за весь. Есть проект постановления: оставить на 2027 год коэффициенты 2026-го. Тогда бумага, пластмасса, ткань и смешанная упаковка выйдут дешевле.</p>
+</section>
+<p class="tihiy" style="margin-top:24px">Проверено 24.12.2026. Перечень и нормативы — <a href="https://www.alta.ru/tamdoc/23ps2414/">постановление № 2414</a>, ставки — <a href="https://www.alta.ru/tamdoc/24ps1041/">№ 1041</a> в редакции 11.03.2026, методика — <a href="https://www.alta.ru/tamdoc/23ps2392/">№ 2392</a>, порядок уплаты — <a href="https://www.alta.ru/tamdoc/24ps1990/">№ 1990</a>, эксперимент — <a href="https://www.alta.ru/tamdoc/24ps0750/">№ 750</a>, доля упаковки — <a href="https://www.alta.ru/tamdoc/23fz0451/">закон № 451-ФЗ</a>, статья 7. Кто платит — закон № 89-ФЗ, статьи 24.2, 24.2-1 и 24.5; штрафы — КоАП, статьи 8.5.1 и 8.41.1. Относится ли товар к перечню, решает название по ОКПД2; коды ТН ВЭД — для тех, кто ввозит. Сайт частный, с Росприроднадзором не связан.</p>
+<script>const GRUPPY = {"1": ["Одежда и изделия текстильные", 3.75, 6.075, 8.424], "2": ["Изделия из бумаги и издательская продукция печатная", 0.8205, 1.1812, 1.536], "3": ["Изделия из картона", 0.8205, 1.1812, 1.536], "4": ["Нефтепродукты", 1.3811, 1.7044, 1.9944], "5": ["Шины, покрышки, камеры резиновые и изделия из резины прочие", 4.124, 5.5675, 6.948], "шины": ["Новые шины без сертификата по ГОСТ Р 51893-2024", 4.124, 100.215, 125.064], "6": ["Трубы, трубки, шланги, ленты конвейерные, бельтинг из вулканизированной резины", 2.062, 3.3405, 4.632], "7": ["Изделия пластмассовые прочие", 1.195, 1.8067, 2.4156], "8": ["Зеркала стеклянные", 0.6574, 1.065, 1.4768], "9": ["Стекло и изделия из стекла", 0.3287, 0.71, 1.1076], "10": ["Оборудование и инструменты ручные с механизированным приводом", 7.60975, 11.5059, 15.38505], "11": ["Элементы первичные и батареи первичных элементов", 11.5491, 16.6308, 21.62], "12": ["Аккумуляторы свинцовые", 0.6987, 1.006, 1.308], "13": ["Батареи аккумуляторные", 11.5491, 16.6308, 21.62], "14": ["Оборудование электрическое осветительное", 2.8625, 4.32775, 5.787], "15": ["Фильтры для двигателей внутреннего сгорания", 0.87325, 1.3202, 1.76535], "16": ["Изделия пластмассовые строительные", 0.5406, 1.1678, 1.8216], "46": ["Картон (знаки 20, 21)", 1.50425, 2.21475, 3.072], "19": ["Картон (знаки 20, 21)", 1.50425, 2.21475, 3.072], "45": ["Бумага (22–39)", 2.25637, 3.32213, 6.144], "18": ["Бумага (22–39)", 2.25637, 3.32213, 6.144], "37": ["Полиэтилен: плёнка, пакеты, канистры (2, 4)", 4.8631, 7.161, 14.895], "35": ["Полиэтилен: плёнка, пакеты, канистры (2, 4)", 4.8631, 7.161, 14.895], "24": ["Полиэтилен: плёнка, пакеты, канистры (2, 4)", 4.8631, 7.161, 14.895], "22": ["Полиэтилен: плёнка, пакеты, канистры (2, 4)", 4.8631, 7.161, 14.895], "48": ["Дерево: поддоны, ящики (50–59)", 1.9393, 2.856, 3.96], "17": ["Дерево: поддоны, ящики (50–59)", 1.9393, 2.856, 3.96], "38": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "39": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "36": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "25": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "26": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "23": ["Полипропилен, полистирол, ПВХ (3, 5, 6)", 6.07888, 8.95125, 19.86], "33": ["ПЭТ прозрачный и голубой (1)", 3.64732, 5.37075, 9.93], "20": ["ПЭТ прозрачный и голубой (1)", 3.64732, 5.37075, 9.93], "34": ["ПЭТ других цветов (1)", 4.8631, 7.161, 14.895], "21": ["ПЭТ других цветов (1)", 4.8631, 7.161, 14.895], "40": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "41": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "42": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "43": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "44": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "27": ["Другая и смешанная пластмасса (7–19, 90–94)", 7.29465, 10.7415, 24.825], "52": ["Бумага и картон с плёнкой, фольгой, жестью (80–89)", 3.0085, 4.4295, 9.216], "32": ["Бумага и картон с плёнкой, фольгой, жестью (80–89)", 3.0085, 4.4295, 9.216], "47": ["Металл (40–49)", 1.5323, 2.25675, 3.13], "31": ["Металл (40–49)", 1.5323, 2.25675, 3.13], "49": ["Ткань (60–69)", 15.46875, 22.78125, 42.12], "28": ["Ткань (60–69)", 15.46875, 22.78125, 42.12], "50": ["Стекло (70–72)", 1.62195, 2.388, 3.312], "29": ["Стекло (70–72)", 1.62195, 2.388, 3.312], "51": ["Другое стекло, стекло с пластмассой или металлом (73–79, 95–99)", 4.05488, 5.97, 13.248], "30": ["Другое стекло, стекло с пластмассой или металлом (73–79, 95–99)", 4.05488, 5.97, 13.248]}, OPYT = ["401110", "401120", "401140", "401150", "401180", "401190", "8450", "850710", "850720", "6103490001", "3920202109", "7612908001", "4811510009"]</script>
+<script src="../ekosbor.js"></script>
+</main>
+</body>
+</html>

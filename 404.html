@@ -38,6 +38,7 @@ button.tekstom { color: var(--akcent); background: none; padding: 4px 0; font-we
 .kod > div { grid-column: 2 / -1 }
 .cifry { font: 600 22px/1.3 "Cascadia Mono", Consolas, monospace; letter-spacing: .02em }
 .uver { text-align: right; font-size: 14px; color: var(--tihiy) }
+.osnova { border-left: 4px solid var(--akcent); padding: 2px 0 2px 12px }
 .vopros { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: 16px; border-top: 1px solid var(--liniya); padding-top: 16px }
 .vopros label { grid-column: 1 / -1; font-weight: 600 }
 .polya { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px }
@@ -69,7 +70,7 @@ td .tihiy { font-size: 13px }
 #otvet > :last-child { margin-bottom: 0 }
 section { overflow-x: auto }
 #schet table { margin-top: 18px }
-#schet td, #schet th + th { text-align: right }
+#schet td, #schet th + th, .chisla td, .chisla th + th { text-align: right }
 </style>
 </head>
 <body>

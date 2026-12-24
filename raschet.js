@@ -32,7 +32,7 @@ else {
     if (z.tsena) telo.append(ryad('Комиссия площадки', o.komissiya), ryad('Остаётся', o.ostatok, 'itog'))
     schet.replaceChildren(
       el('table', {}, el('thead', {}, el('tr', {}, ...['Официальный ввоз', 'На штуку', 'На партию'].map(t => el('th', { scope: 'col', textContent: t })))), telo),
-      el('p', { className: 'tihiy', style: 'margin-top:12px', textContent: 'Без налога с продаж, рекламы, возвратов и сертификатов. НДС на ввозе посчитан как расход. Таможенный сбор — ставки 2026 года.' }))
+      el('p', { className: 'tihiy', style: 'margin-top:12px', textContent: 'Без налога с продаж, рекламы, возвратов, экосбора и сертификатов. НДС на ввозе посчитан как расход. Таможенный сбор — ставки 2026 года.' }))
   }
 
   function otkryt() {  // код — в адресе страницы, после решётки
